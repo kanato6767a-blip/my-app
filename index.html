@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1e293b" />
+  <title>My App</title>
+  <link rel="manifest" href="./manifest.json" />
+</head>
+<body>
+  <main style="font-family: sans-serif; text-align: center; padding: 40px;">
+    <h1>My App</h1>
+    <p>PWAとして動作するWebサイトです。</p>
+  </main>
+  <script>
+    if ("serviceWorker" in navigator) {
+      navigator.serviceWorker.register("./sw.js");
+    }
+  </script>
+</body>
+</html>
